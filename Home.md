@@ -3,7 +3,8 @@
 <img src="https://user-images.githubusercontent.com/51049245/127727173-e1d58d58-2b76-4be1-8f2f-0be323ade51e.png"/>
 <p>
 
-## Tetris Version 1.0
+## [Tetris Version 1.0](https://gist.github.com/DataWraith/5236083) 
+
 <p align="center">
 <img src="https://user-images.githubusercontent.com/51049245/127727135-117a63a8-8570-47aa-a528-2ea399bcf436.png"/>
 <p>
