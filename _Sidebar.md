@@ -1,4 +1,4 @@
-## 📌  개발 목표과 방법의 명확성
+## 📌  개발 목표과 <br>방법의 명확성
 - [개발 목표과 방법](https://github.com/haryan248/DataBase_Airline_Reservation_System/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EA%B8%B0%EC%88%A0%EC%84%9C)
 - [요구사항 정의서](https://github.com/haryan248/Java_Programming_Tetris/wiki/%EC%9A%94%EA%B5%AC-%EC%82%AC%ED%95%AD-%EC%A0%95%EC%9D%98%EC%84%9C)
 - [기능 정의서](https://github.com/haryan248/Java_Programming_Tetris/wiki/%EA%B8%B0%EB%8A%A5-%EC%A0%95%EC%9D%98%EC%84%9C)
