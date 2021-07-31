@@ -5,6 +5,6 @@
 - [팀원 역할](https://github.com/haryan248/Java_Programming_Tetris/wiki/%ED%8C%80%EC%9B%90-%EC%97%AD%ED%95%A0)
 
 ## 📌 개발 현황 및 구현
-- [프로젝트 장단점]()
+- [테트리스 v1.0/v2.0]()
 
 ## 📌 프로젝트 결론
