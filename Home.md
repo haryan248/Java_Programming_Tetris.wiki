@@ -1,3 +1,8 @@
+# 테트리스 오픈소스 프로젝트
+<p align="center">
+<img src="https://user-images.githubusercontent.com/51049245/127727173-e1d58d58-2b76-4be1-8f2f-0be323ade51e.png"/>
+<p>
+
 ## Tetris Version 1.0
 <p align="center">
 <img src="https://user-images.githubusercontent.com/51049245/127727135-117a63a8-8570-47aa-a528-2ea399bcf436.png"/>
@@ -9,4 +14,6 @@
 
 ## Tetris Version 2.0
 
+<p align="center">
 <img src="https://user-images.githubusercontent.com/51049245/127727126-f3d97a90-1fb3-43b7-82b7-3e1eeb670e05.png"/>
+<p>
