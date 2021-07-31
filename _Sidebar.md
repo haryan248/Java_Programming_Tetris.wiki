@@ -2,7 +2,7 @@
 - [개발 목표과 방법](https://github.com/haryan248/DataBase_Airline_Reservation_System/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EA%B8%B0%EC%88%A0%EC%84%9C)
 
 ## 📌팀원 소개
-- [팀원 역할]()
+- [팀원 역할](https://github.com/haryan248/Java_Programming_Tetris/wiki/%ED%8C%80%EC%9B%90-%EC%97%AD%ED%95%A0)
 
 ## 📌 개발 현황 및 구현
 - [프로젝트 장단점]()
